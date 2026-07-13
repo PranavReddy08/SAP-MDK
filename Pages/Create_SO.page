@@ -1,0 +1,10 @@
+{
+	"_Type": "Page",
+	"_Name": "Create_SO",
+	"Controls": [
+		{
+			"_Name": "SectionedTable0",
+			"_Type": "Control.Type.SectionedTable"
+		}
+	]
+}

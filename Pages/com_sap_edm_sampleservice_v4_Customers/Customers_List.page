@@ -1,0 +1,89 @@
+{
+	"Controls": [
+		{
+			"FilterFeedbackBar": {
+				"ShowAllFilters": false,
+				"_Type": "Control.Type.FilterFeedbackBar"
+			},
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable",
+			"Sections": [
+				{
+					"Separators": {
+						"TopSectionSeparator": false,
+						"BottomSectionSeparator": true,
+						"HeaderSeparator": true,
+						"FooterSeparator": true,
+						"ControlSeparator": true
+					},
+					"_Type": "Section.Type.ContactCell",
+					"Target": {
+						"Service": "/CustomerApp/Services/com_sap_edm_sampleservice_v4.service",
+						"EntitySet": "Customers"
+					},
+					"_Name": "SectionContactCell0",
+					"Visible": true,
+					"EmptySection": {
+						"FooterVisible": false
+					},
+					"ContactCell": {
+						"Visible": true,
+						"DetailImage": "/CustomerApp/Rules/Geticon.js",
+						"BadgeImage": "res://contact.png",
+						"Headline": "{FirstName}",
+						"Subheadline": "{EmailAddress}",
+						"Description": "{Country}",
+						"OnPress": "/CustomerApp/Actions/com_sap_edm_sampleservice_v4/Customers/NavToCustomers_Detail.action",
+						"ContextMenu": {
+							"PerformFirstActionWithFullSwipe": true
+						},
+						"Styles": {
+							"DetailImage": "/CustomerApp/Rules/Geticon.js"
+						}
+					},
+					"DataPaging": {
+						"ShowLoadingIndicator": false,
+						"PageSize": 50
+					},
+					"DetailImageIsCircular": true,
+					"UseHeadlineForDetailImage": false,
+					"Search": {
+						"Enabled": true
+					}
+				}
+			],
+			"LoadingIndicator": {
+				"Enabled": true,
+				"Text": "Loading, please wait..."
+			}
+		}
+	],
+	"_Type": "Page",
+	"_Name": "Customers_List",
+	"ActionBar": {
+		"Items": [
+			{
+				"_Type": "Control.Type.ActionBarItem",
+				"_Name": "Next",
+				"Caption": "Item",
+				"Icon": "sap-icon://sys-next-page",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true
+			},
+			{
+				"_Type": "Control.Type.ActionBarItem",
+				"_Name": "Create",
+				"Caption": "Item",
+				"Icon": "sap-icon://create",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true,
+				"OnPress": "/CustomerApp/Actions/NavtoCreate.action"
+			}
+		],
+		"_Name": "ActionBar1",
+		"_Type": "Control.Type.ActionBar",
+		"Caption": "$(L,Customers)"
+	}
+}

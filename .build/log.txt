@@ -1,0 +1,2 @@
+Pass:
+Generated bundle file /home/user/projects/CustomerApp/.build/CustomerApp/.build/uploadBundle.zip

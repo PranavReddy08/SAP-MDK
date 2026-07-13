@@ -1,0 +1,44 @@
+{
+	"Credential": "cf",
+	"Template": {
+		"Id": "@ext-mdkvsc-npm-dev/generator-mdk",
+		"Name": "List Detail",
+		"Version": "0.0.1"
+	},
+	"CF": {
+		"Target": "https://api.cf.us10-001.hana.ondemand.com",
+		"Organization": "36478dc8-5ad3-49b4-9644-7daffebd6bd0",
+		"Space": "975b24e5-37b3-4211-bfa4-c55e8b3e5fb8"
+	},
+	"MobileService": {
+		"Type": "standard",
+		"AdminAPI": "https://mobile-service-cockpit-api.cfapps.us10.hana.ondemand.com/cockpit/v1/org/36478dc8-5ad3-49b4-9644-7daffebd6bd0/space/975b24e5-37b3-4211-bfa4-c55e8b3e5fb8",
+		"AppId": "basicapp",
+		"Destination": [
+			"com.sap.edm.sampleservice.v4",
+			"basicapp",
+			"purchaseorder",
+			"CAPMBackend",
+			"Test"
+		]
+	},
+	"Onboarding": {
+		"Schema": "sapmobilesvcs",
+		"TimeZone": "UTC",
+		"URL": "sapmobilesvcs://?AppId=basicapp&ClientId=2b0f302e-687d-4f36-a474-8c6f86f62d1c&ServerUrl=https://ddce4143trial-dev-basicapp.cfapps.us10-001.hana.ondemand.com&SapCloudPlatformEndpoint=https://ddce4143trial-dev-basicapp.cfapps.us10-001.hana.ondemand.com&AuthorizationEndpointUrl=https://ddce4143trial-dev-basicapp.cfapps.us10-001.hana.ondemand.com/oauth2/api/v1/authorize&RedirectUrl=https://ddce4143trial-dev-basicapp.cfapps.us10-001.hana.ondemand.com&TokenUrl=https://ddce4143trial-dev-basicapp.cfapps.us10-001.hana.ondemand.com/oauth2/api/v1/token&multiUser=false"
+	},
+	"LCAP": {
+		"FullName": "",
+		"Service": [],
+		"sourceTemplate": {
+			"id": "html5moduletemplates.basicSAPUI5ApplicationProjectModule",
+			"version": "1.40.12"
+		}
+	},
+	"Build": {
+		"SourceMap": true,
+		"TSTarget": "es6",
+		"WMF": true,
+		"Platform": "iOS & Android"
+	}
+}

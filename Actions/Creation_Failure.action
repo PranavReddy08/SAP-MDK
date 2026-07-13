@@ -1,0 +1,11 @@
+{
+	"_Type": "Action.Type.Message",
+	"ActionResult": {
+		"_Name": "Creation_Failure"
+	},
+	"Message": "Creation Failed",
+	"OKCaption": "Ok",
+	"OnOK": "/CustomerApp/Actions/CloseModalPage_Complete.action",
+	"CancelCaption": "Cancel",
+	"OnCancel": "/CustomerApp/Actions/CloseModalPage_Cancel.action"
+}

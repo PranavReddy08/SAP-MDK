@@ -1,0 +1,34 @@
+{
+	"_Type": "Action.Type.ODataService.CreateRelatedEntity",
+
+	"ActionResult": {
+		"_Name": "CreateNew_SalesOrder"
+	},
+
+	"Target": {
+		"Service": "/CustomerApp/Services/com_sap_edm_sampleservice_v4.service",
+		"EntitySet": "SalesOrderHeaders"
+	},
+
+	"ParentLink": {
+		"Property": "SalesOrders",
+		"Target": {
+			"Service": "/CustomerApp/Services/com_sap_edm_sampleservice_v4.service",
+			"EntitySet": "Customers",
+			"ReadLink": ""
+		}
+	},
+
+	"Properties": {
+
+		"CurrencyCode": "#Control:socurrencycode/#Value",
+
+		"GrossAmount": "#Control:sogrossamount/#Value",
+
+		"LifeCycleStatus": "#Control:solcs/#Value",
+
+		"LifeCycleStatusName": "#Control:solcsn/#Value",
+
+		"NetAmount": "#Control:sonetamount/#Value"
+	}
+}
